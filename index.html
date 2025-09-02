@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAIN.NET Crypto Scanner — 50 Coins</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-financial@3.3.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="title">📊 Crypto Scanner — <b>ZAIN.NET</b></div>
+    <div class="contact">WA: <a href="https://wa.me/6285231176597" target="_blank">085231176597</a></div>
+  </header>
+
+  <section class="toolbar">
+    <div class="group">
+      <label>Timeframe</label>
+      <select id="tf">
+        <option value="15m">15m</option>
+        <option value="30m">30m</option>
+        <option value="1h" selected>1h</option>
+        <option value="4h">4h</option>
+        <option value="1d">1d</option>
+      </select>
+    </div>
+    <div class="group">
+      <label>Risk</label>
+      <input id="risk" type="number" min="0.25" step="0.25" value="1">
+    </div>
+    <div class="group">
+      <label>Reward</label>
+      <input id="reward" type="number" min="1" step="0.5" value="3">
+    </div>
+    <button id="refresh" class="btn">🔄 Refresh</button>
+  </section>
+
+  <main class="layout">
+    <aside class="left">
+      <table id="coinTable">
+        <thead>
+          <tr><th>Coin</th><th>Sinyal</th><th>Skor</th><th>Detail</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </aside>
+
+    <section class="right">
+      <div class="chart-wrap">
+        <canvas id="chart"></canvas>
+        <div id="smartBox" class="smart-box"></div>
+      </div>
+      <div class="tv-link">
+        <a id="tvAnchor" href="https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT" target="_blank">🔗 Buka di TradingView</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    CREATE BY <b>ZAIN.NET</b> • Semua analisa bersifat edukasi, bukan saran finansial.
+  </footer>
+</body>
+</html>
